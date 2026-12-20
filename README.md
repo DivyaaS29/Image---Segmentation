@@ -1,4 +1,4 @@
-# Image---Segmentation-DCUnet
+# Image-Segmentation-DCUnet
 
 Osteoarthritis (OA) is one of the most common musculoskeletal disorders, primarily affecting joints such as the knees, hips, and hands. It is characterized by the degeneration of articular cartilage and changes in the underlying bone structures, potentially resulting in pain, stiffness, and reduced mobility.
 
