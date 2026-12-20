@@ -1,3 +1,40 @@
+Osteoarthritis (OA) is a degenerative joint disorder that commonly affects the knee, leading to changes in cartilage and underlying bone structures. 
+Medical imaging, particularly Magnetic Resonance Imaging (MRI), plays an important role in studying these structural changes.
+This project explores the application of Deep Convolutional U-Net (DC-UNet) for automated segmentation of bone structures in knee MRI images. Using manually annotated MRI images as ground truth, the project investigates how deep learning can identify and extract anatomical regions at the pixel level.
+The repository also includes a separate image classification experiment using ResNet152V2 to explore the categorization of knee images into different osteoarthritis severity levels.
+
+Dataset
+The project uses data derived from the Imorphics dataset, a subset of the publicly available Osteoarthritis Initiative (OAI) research database.
+The OAI is a multicentre research initiative sponsored by the National Institutes of Health (NIH), designed to support research into the development and progression of knee osteoarthritis.
+Each case contains 160 two-dimensional MRI slices extracted from a three-dimensional knee MRI sequence. Manually annotated segmentation masks are used as ground-truth references.
+
+Model Architecture: DC-UNet
+The primary segmentation model is based on the DC-UNet architecture.
+It follows an encoder-decoder structure that extracts spatial features from MRI images and reconstructs segmentation maps using upsampling and skip connections.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 OA is one of the most frequent medical conditions in humans. 
 According to estimates, up to half of the persons with osteoarthritic joint abnormalities seen by imaging or clinical examination are asymptomatic or have minor symptoms. 
 OA is known to cause severe impairment in some sites, including the joint of the thumb, the hip and the knee joints. 
